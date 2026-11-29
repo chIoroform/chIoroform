@@ -28,5 +28,13 @@ he/him . $\color{#fcc8ee}{\textbf{extreme}}$ paranoia & sensitive $\color{#b3c0e
   <summary>The Ultron of PonyTown</summary><h5 align="center">
  <a href="https://github.com/pony-town-nominations"> @pony-town-nominations </a> ⋆ <a href="https://github.com/Knox-Event"> @Knox-Event </a> ⋆ <a href="https://github.com/piddlesjet"> @piddlesjet </a> ⋆ <a href="https://github.com/THE-TEMPIST"> @THE-TEMPIST </a> ⋆ <a href="https://github.com/marvelous-pt"> @marvelous-pt‎ </a> ⋆ <a href="https://github.com/pt-hall-of-fans"> @pt-hall-of-fans </a> ⋆ <a href="https://github.com/juminotown"> @juminotown </a> <br> 
   </details>
+  
+<details>
+  <summary>PLS READ</summary><h5 align="center">
+ I may act irrational due to paranoia. 
+New people tend to cause this more, so please bare with me if it seems I am <br> 'interrogating' you, it's out of habit mostly, but it's imperative in making me feel secure. <br> 
+<br>
+I can be extremely sensitive sometimes and I really would appreciate if you were kind to me, I don't want people to be mean to me :(
+  </details>
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
