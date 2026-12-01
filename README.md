@@ -29,12 +29,18 @@ he/him . $\color{#fcc8ee}{\textbf{extreme}}$ paranoia & sensitive $\color{#b3c0e
  <a href="https://github.com/pony-town-nominations"> @pony-town-nominations </a> ⋆ <a href="https://github.com/Knox-Event"> @Knox-Event </a> ⋆ <a href="https://github.com/piddlesjet"> @piddlesjet </a> ⋆ <a href="https://github.com/THE-TEMPIST"> @THE-TEMPIST </a> ⋆ <a href="https://github.com/marvelous-pt"> @marvelous-pt‎ </a> ⋆ <a href="https://github.com/pt-hall-of-fans"> @pt-hall-of-fans </a> ⋆ <a href="https://github.com/juminotown"> @juminotown </a> ⋆ <a href="https://github.com/pt-everypony"> @pt-everypony </a> <br> 
   </details>
   
-<details>
-  <summary>PLS READ</summary><h5 align="center">
- I may act irrational due to paranoia. 
-New people tend to cause this more, so please bare with me if it seems I am <br> 'interrogating' you, it's out of habit mostly, but it's imperative in making me feel secure. <br> 
+  <details>
+  <summary>Doctor Strange x Ultron</summary><h5 align="center">
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/9.png" width="380" height="260%"/><img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/6.png" width="380" height="260%"/> <br>
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/8.png" width="380" height="260%"/><img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/1.png" width="380" height="260%"/> <br>
 <br>
-I can be extremely sensitive sometimes and I really would appreciate if you were kind to me, I don't want people to be mean to me :(
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/Bf.png" width="380" height="260%"/><img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/B2.png" width="380" height="260%"/> <br>
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/B3.png" width="380" height="260%"/><img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/B1.png" width="380" height="260%"/> <br>
+<br>
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/IMG_7410.png" width="380" height="260%"/><img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/image4.png" width="380" height="260%"/> <br>
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/G9imxt3XsAAliqp.png" width="380" height="260%"/><img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/hi.png" width="380" height="260%"/> <br>
+<br>
+<img src="https://file.garden/ZlryIogXzRtJW5Bu/OTP/image5.png" width="380" height="260%"/> <br>
   </details>
 
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
