@@ -20,7 +20,7 @@ he/him . $\color{#fcc8ee}{\textbf{extreme}}$ paranoia & sensitive $\color{#b3c0e
   </a>
 </p>
 <p align="center">
-<a href="https://ultron.atabook.org/" rel="nofollow">新book</a>ㅤ<a href="https://rentry.co/ultron" rel="nofollow">rentry</a>ㅤ<a href="https://straw.page" rel="nofollow">strawpage</a>ㅤ<a href="rentry.co/kinning" rel="nofollow">kinlist</a>
+<a href="https://ultron.atabook.org/" rel="nofollow">新book</a>ㅤ<a href="https://rentry.co/ultron" rel="nofollow">rentry</a>ㅤ<a href="https://straw.page" rel="nofollow">strawpage</a>ㅤ<a href="https://rentry.co/kinning" rel="nofollow">kinlist</a>
   </a>
 </h5>
 
